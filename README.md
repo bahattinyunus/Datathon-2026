@@ -112,4 +112,6 @@ kaggle competitions submit -c <competition-name> -f final_submission_stacked.csv
 
 > **Başarılar!** Bu repo, makine öğrenmesi mühendisliği en iyi pratikleri (best practices) kullanılarak yarışma skorlarını zirveye taşımak üzere mimarilendirilmiştir.
 
-
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
