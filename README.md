@@ -112,10 +112,12 @@ kaggle competitions submit -c <competition-name> -f final_submission_stacked.csv
 
 > **Başarılar!** Bu repo, makine öğrenmesi mühendisliği en iyi pratikleri (best practices) kullanılarak yarışma skorlarını zirveye taşımak üzere mimarilendirilmiştir.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
